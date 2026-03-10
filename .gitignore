@@ -1,6 +1,13 @@
 .DS_Store
 .build-venv/
 .build-venv-*/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
 build/
 dist/
 output/

@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a focused improvement
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for concrete improvements. For broad ideas or support questions, prefer Discussions.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What user pain point or limitation does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you want
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you tried
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, links, example articles, or UI notes
+    validations:
+      required: false

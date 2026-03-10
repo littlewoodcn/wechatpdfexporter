@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a reproducible bug or regression
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please provide enough detail for someone else to reproduce it.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: App version, commit hash, or release tag
+      placeholder: main / v0.1.0 / commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: export_mode
+    attributes:
+      label: Export mode
+      options:
+        - Clean layout
+        - Safari original page
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: macOS version, CPU architecture, Python version if relevant
+      placeholder: macOS 14.7, Apple Silicon, Python 3.9
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Paste the article URL
+        3. Choose export mode
+        4. Click export
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or sample output
+      description: Paste traceback, console output, or screenshots if available
+      render: shell
+    validations:
+      required: false
