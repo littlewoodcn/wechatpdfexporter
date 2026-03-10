@@ -1,0 +1,8 @@
+.DS_Store
+.build-venv/
+.build-venv-*/
+build/
+dist/
+output/
+tmp/
+packaging/runtime/
